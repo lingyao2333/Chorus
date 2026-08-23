@@ -45,7 +45,7 @@
 
 ## PR & commit conventions
 
-- 从默认分支 `master` 派生 feature 分支；禁止直接 push
+- 从默认分支 `main` 派生 feature 分支；禁止直接 push
 - Commit message 遵循 conventional commits（`feat:` / `fix:` / `docs:` / `refactor:` / `chore:`）
 - 所有 lint / test / typecheck 通过后通过 `gh pr create` 开 PR
 - PR 描述必须关联到 `SPEC.md` 中的对应章节（人格系统 / 数据归属 / 三端协同 / 安全）
